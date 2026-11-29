@@ -5,6 +5,7 @@ Documentation about the whole homelab
 
 - [Add a new disk](infra_add_new_disk.md)
 - [Back up all data from a Raspberry Pi](infra_backup_full_data_from_raspberry_pi.md)
+- [Debugging board](infra_debugging_board.md)
 - [Infrastructure lists](infra_lists.md)
 - [MikroTik](infra_mikrotik.md)
 
