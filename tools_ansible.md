@@ -93,6 +93,27 @@ sample-role/
 
 When is done creating, we can push to our repository.
 
+### Creating virtual environment
+```bash
+# Create python-venv dir
+mkdir python-venv && cd python-venv
+
+# Install python3-venv
+sudo apt install python3.14-venv
+
+# Create virtual environment called ansible2.22
+python3 -m venv ansible2.22
+
+# Activate venv
+source ansible2.22/bin/activate
+
+# Upgrade pip
+python3 -m pip install --upgrade pip
+
+# Install requirements.txt
+pip install -r requirements.txt
+```
+
 ### Installing Roles
 We can specifying roles on one yaml file like this https://gitlab.com/playground-server-project/devops/ansible/ansible-workspace/ansible-workspace/-/blob/master/roles.yaml?ref_type=heads.
 
