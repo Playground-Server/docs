@@ -43,7 +43,7 @@ Workspace tree
 └── roles.yaml
 ```
 
-**\[FOR NOW NOT USED\]** If we want to separate between environment, we can use different branch. And for `inventory and playbooks` directory, we can specify per environment at `.gitmodules` file. For example:
+**\[FOR NOW IT'S NOT USED\]** If we want to separate between environment, we can use different branch. And for `inventory and playbooks` directory, we can specify per environment at `.gitmodules` file. For example:
 
 ```
 [submodule "playbooks"]
@@ -56,7 +56,7 @@ Workspace tree
 	branch = dev
 ```
 
-### \[UNUSED\] PHPIpan Dynamic Inventory
+### \[UNUSED\] PHPIpam Dynamic Inventory
 
 Dynamic inventory copied from https://github.com/pooryasheikh/phpipam-inventory. We just need to install `python-dotenv` from `pip`. And then make the python script executable with `chmod +x`. After that we can test it with below command.
 
