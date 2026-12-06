@@ -17,8 +17,12 @@
 | worker-05 | Lenovo ThinkCentre M710Q | Ubuntu Server 26.04.1 LTS | 128GB SSD | amd64, i5-7500, 4GB RAM (currently 8, added by coworker's RAM 4GB) | Device is still rented to coworkers |
 
 ### Application List
-| Hostname | Applications |
+| Categories | Applications |
 | --- | --- |
-| util-01 | Teleport Master ([teleport.devopsplayground.my.id](https://teleport.devopsplayground.my.id)), acme.sh (certificate distribution), LDAP (under consideration), Ansible |
-| util-02 | NXRM ([nexus.devopsplayground.my.id](https://nexus.devopsplayground.my.id)), NFS/Longhorn |
-| k8s-xx | Kubernetes workloads |
+| Hardening & CI/CD Tools | Ansible, FluxCD, Github Action |
+| Access Control | Warpgate |
+| Storage Management | NFS/Longhorn |
+| Observability & Alerting | Prometheus Stack, Alertmanager to Discord, Loki |
+| Secret Management | Vault and ESO |
+| Networking & DNS | Metallb, Nginx Gateway Fabrics, External DNS |
+| Certificate Management | cert-manager |
