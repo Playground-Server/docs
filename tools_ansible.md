@@ -22,7 +22,6 @@ pip install -r requirements.txt
 ```
 
 ### Workspace
-
 Workspace tree
 
 ```
@@ -40,11 +39,15 @@ Workspace tree
 ├── playbook.yaml
 ├── playbooks
 │   └── bootstrap.yaml
-└── roles.yaml
+└── collections.yaml
+```
+
+### Generate ansible.cfg
+```
+ansible-config init > ansible.cfg
 ```
 
 **\[FOR NOW IT'S NOT USED\]** If we want to separate between environment, we can use different branch. And for `inventory and playbooks` directory, we can specify per environment at `.gitmodules` file. For example:
-
 ```
 [submodule "playbooks"]
 	path = playbooks
@@ -57,7 +60,6 @@ Workspace tree
 ```
 
 ### \[UNUSED\] PHPIpam Dynamic Inventory
-
 Dynamic inventory copied from https://github.com/pooryasheikh/phpipam-inventory. We just need to install `python-dotenv` from `pip`. And then make the python script executable with `chmod +x`. After that we can test it with below command.
 
 ```bash
@@ -65,7 +67,6 @@ ansible-inventory --inventory=inventory/phpipam_inventory.py --list --yaml
 ```
 
 ### Inventory
-
 ### Ansible Vault
 Create pass file, and then type command. Type value that want to encrypted. Once done press `ctrl+d` twice (if value doesn't have newline).
 
